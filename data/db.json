@@ -1,0 +1,15 @@
+{
+  "payDay": 10,
+  "confirmations": {
+    "2026-08-19": true
+  },
+  "excuses": [
+    {
+      "id": "c546631e-27ef-43aa-acb0-f8b72cf50394",
+      "text": "test",
+      "author": "Anonim",
+      "day": "2026-08-19",
+      "createdAt": "2026-08-19T10:43:17.394Z"
+    }
+  ]
+}
