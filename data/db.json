@@ -1,8 +1,6 @@
 {
   "payDay": 10,
-  "confirmations": {
-    "2026-08-19": true
-  },
+  "confirmations": {},
   "excuses": [
     {
       "id": "c546631e-27ef-43aa-acb0-f8b72cf50394",

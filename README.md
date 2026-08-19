@@ -15,6 +15,31 @@ npm run test     # testy logiki kalendarzowej
 npm run build    # build produkcyjny
 ```
 
+## Docker
+
+Zbudowanie i uruchomienie aplikacji produkcyjnej:
+
+```bash
+docker compose up --build -d
+```
+
+Aplikacja będzie dostępna pod adresem <http://localhost:3000>. Stan z `data/db.json`
+jest przechowywany w nazwanym wolumenie `czy_na_czas_app_data`, więc przetrwa wymianę
+kontenera. Logi i zatrzymanie usługi:
+
+```bash
+docker compose logs -f app
+docker compose down
+```
+
+Port hosta można zmienić bez edycji pliku Compose, np. w PowerShellu:
+
+```powershell
+$env:PORT=8080; docker compose up --build -d
+```
+
+Usunięcie również zapisanych danych wymaga jawnego użycia `docker compose down -v`.
+
 ## Jak liczony jest werdykt
 
 `lib/payday.ts` to czysta funkcja bez I/O:
